@@ -2,16 +2,16 @@ class Eyeq < Formula
   desc "Multi-video subjective quality comparison tool"
   homepage "https://github.com/elxy/eyeq"
   license "LGPL-2.1-or-later"
-  version "0.0.4"
+  version "0.1.0"
 
   on_macos do
     url "https://github.com/elxy/eyeq/releases/download/v#{version}/eyeq-v#{version}-macos-arm64.tar.gz"
-    sha256 "cc569bcf5446071e8037f51f708ae306336483a60b54874a182bf9ceb8c677c9"
+    sha256 "d47b4c9e598794bbbf6000115a97ac14f000c87c99b887334ef4c5bc1800978e"
   end
 
   on_linux do
     url "https://github.com/elxy/eyeq/releases/download/v#{version}/eyeq-v#{version}-linux-x86_64.tar.gz"
-    sha256 "fa94544cb3b417d1ac72324d2bccb69a43f634f4aed966f7035f26aa1d2fa964"
+    sha256 "8d5d0d1c4501f4c7d2b81d72494a0b6fe7d8c3904d5c7072c4d7e071987c26c7"
   end
 
   depends_on "ffmpeg"
